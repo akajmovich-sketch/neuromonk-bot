@@ -1,0 +1,29 @@
+{
+  "name": "neuromonk-bot",
+  "version": "0.1.0",
+  "description": "Telegram-бот Neuromonk для чайной тусовки (мастермайнды, чай-карма, квесты, AI-монах).",
+  "main": "dist/bot.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/bot.ts",
+    "build": "tsc",
+    "start": "node dist/bot.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "grammy",
+    "neuromonk",
+    "tea"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "grammy": "^1.30.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.5"
+  }
+}

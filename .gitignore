@@ -1,0 +1,23 @@
+# Зависимости
+node_modules/
+
+# Сборка
+dist/
+
+# Переменные окружения
+.env
+.env.local
+.env.*.local
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# IDE / редакторы
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
