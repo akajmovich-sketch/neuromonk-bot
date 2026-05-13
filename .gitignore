@@ -21,3 +21,6 @@ yarn-error.log*
 *.swp
 .DS_Store
 Thumbs.db
+
+# Локальное файловое хранилище с данными пользователей
+data/db.json
